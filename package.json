@@ -1,0 +1,35 @@
+{
+  "name": "faceguard",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@next/swc-win32-x64-msvc": "^15.3.2",
+    "@nextui-org/react": "^2.3.6",
+    "axios": "^1.7.2",
+    "firebase": "^10.12.1",
+    "framer-motion": "^11.2.6",
+    "next": "14.2.3",
+    "next-themes": "^0.3.0",
+    "nodemailer": "^6.9.13",
+    "react": "^18",
+    "react-dom": "^18",
+    "react-hook-form": "^7.51.5",
+    "react-hot-toast": "^2.4.1",
+    "react-icons": "^5.2.1",
+    "react-webcam": "^7.2.0",
+    "sharp": "^0.33.4",
+    "socket.io-client": "^4.7.5"
+  },
+  "devDependencies": {
+    "eslint": "^8",
+    "eslint-config-next": "14.2.3",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1"
+  }
+}
